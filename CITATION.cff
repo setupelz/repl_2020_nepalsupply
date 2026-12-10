@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this archive, cite the paper below."
+title: "Replication archive: Disaggregated household energy supply measurement to support equitable municipal energy planning in rural Nepal"
+type: software
+license: MIT
+authors:
+  - family-names: Pelz
+    given-names: Setu
+    affiliation: International Institute for Applied Systems Analysis
+    orcid: https://orcid.org/0000-0002-3528-8679
+preferred-citation:
+  type: article
+  title: "Disaggregated household energy supply measurement to support equitable municipal energy planning in rural Nepal"
+  authors:
+    - family-names: Pelz
+      given-names: Setu
+  journal: "Energy for Sustainable Development"
+  volume: 59
+  start: 8
+  end: 21
+  year: 2020
+  doi: 10.1016/j.esd.2020.08.010

@@ -1,0 +1,26 @@
+# Paths that must never enter a public repository or deposit.
+# One path or glob per line, relative to the project root; '#' starts a comment.
+
+# Survey data (GIZ Nepal / RERA): the de-identified file still holds household GPS,
+# so it is shared only on request; the identified originals stay in _local/
+Data/raw/full_dataset.xlsx
+Data/raw/gis/h3_uuid.xlsx
+_local/
+
+# RERA / GIZ-provided infrastructure data
+Data/raw/gis/mhp_locations.*
+
+# Written by run_all.R from the survey: analysis data, hexagon train/test split,
+# hexagon covariates with the hydropower factor, cluster files
+Data/processed/
+
+# Third-party layers with no redistribution right or an unverified licence: download steps only
+Data/raw/HRSL/
+Data/raw/gis/Accessibility/
+Data/raw/gis/Elevation/
+Data/raw/gis/Nightlights/
+Data/raw/gis/WorldBank/
+Data/raw/gis/Admin/gadm36_NPL_*
+
+# Audit material not for release
+_not_for_release/

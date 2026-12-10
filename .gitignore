@@ -1,0 +1,37 @@
+# ---- Restricted inputs (GIZ Nepal / RERA; see README.md, Data). Mirrors package_excludes.txt ----
+/Data/raw/full_dataset.xlsx
+/Data/raw/gis/h3_uuid.xlsx
+/Data/raw/gis/mhp_locations.*
+
+# ---- Third-party layers downloaded by Code/00_download_inputs.R (no redistribution) ----
+/Data/raw/HRSL/
+/Data/raw/gis/Accessibility/
+/Data/raw/gis/Elevation/
+/Data/raw/gis/Nightlights/
+/Data/raw/gis/WorldBank/
+/Data/raw/gis/Admin/gadm36_NPL_*
+/Data/raw/gis/Admin/license.txt
+
+# ---- Written by run_all.R (analysis data and cluster files hold survey-derived values) ----
+/Data/processed/
+
+# ---- Local material kept out of the release: identifiable survey files, manuscript
+# source, unused inputs and code, past logs and outputs ----
+/_not_for_release/
+/_local/
+
+# ---- R environment ----
+/renv/library/
+/renv/staging/
+/renv/local/
+/renv/cellar/
+/renv/lock/
+/renv/python/
+/renv/sandbox/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# ---- OS ----
+.DS_Store
