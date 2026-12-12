@@ -1,5 +1,9 @@
 # Disaggregated household energy supply measurement to support equitable municipal energy planning in rural Nepal
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25122595.svg)](https://doi.org/10.5281/zenodo.25122595)
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25122595 (all versions).
+
 Replication archive for:
 
 > Pelz, S. (2020). Disaggregated household energy supply measurement to support
